@@ -57,3 +57,6 @@ Kullanıcılar sisteme kayıt olabilir, giriş yapabilir ve izledikleri veya izl
 
 * Sena Öz
 * Songül Can
+
+## Video Linki
+* https://youtu.be/xSQ3hvXvLC8
