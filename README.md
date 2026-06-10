@@ -58,5 +58,9 @@ Kullanıcılar sisteme kayıt olabilir, giriş yapabilir ve izledikleri veya izl
 * Sena Öz
 * Songül Can
 
+##  Canlı Demo
+
+http://95.130.171.20/~st23360859033
+
 ## Video Linki
 * https://youtu.be/xSQ3hvXvLC8
